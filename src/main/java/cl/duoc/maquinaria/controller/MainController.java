@@ -26,7 +26,7 @@ import java.util.Locale;
  */
 public class MainController {
 
-    // =====================================================================
+    // ============================cambio de kyo=========================================
     // EP3: asigna aquí tu implementación de MaquinaDAO
     //      (por ejemplo: = new MiImplementacionDAO();).
     //      No es necesario modificar ninguna otra parte de esta clase.
