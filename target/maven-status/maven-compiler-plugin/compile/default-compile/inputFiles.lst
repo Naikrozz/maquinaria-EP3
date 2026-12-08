@@ -1,0 +1,13 @@
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\App.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\conexion\ConexionBD.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\conexion\InicializadorBD.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\conexion\PruebaConexion.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\controller\MainController.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\dao\MaquinaDAO.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\dao\MaquinaDAOMySQL.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\dao\PersistenciaException.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\Launcher.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\model\CargadorFrontal.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\model\Certificable.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\model\Excavadora.java
+C:\Users\Naikros\Desktop\desarrollo a objeto\prueba 3 final\Maquinaria_EP3_Base\src\main\java\cl\duoc\maquinaria\model\Maquina.java

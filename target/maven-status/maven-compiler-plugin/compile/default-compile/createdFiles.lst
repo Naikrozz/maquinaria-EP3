@@ -1,0 +1,13 @@
+cl\duoc\maquinaria\dao\MaquinaDAOMySQL.class
+cl\duoc\maquinaria\conexion\InicializadorBD.class
+cl\duoc\maquinaria\conexion\ConexionBD.class
+cl\duoc\maquinaria\controller\MainController.class
+cl\duoc\maquinaria\App.class
+cl\duoc\maquinaria\model\Certificable.class
+cl\duoc\maquinaria\dao\MaquinaDAO.class
+cl\duoc\maquinaria\model\CargadorFrontal.class
+cl\duoc\maquinaria\conexion\PruebaConexion.class
+cl\duoc\maquinaria\model\Excavadora.class
+cl\duoc\maquinaria\model\Maquina.class
+cl\duoc\maquinaria\Launcher.class
+cl\duoc\maquinaria\dao\PersistenciaException.class
