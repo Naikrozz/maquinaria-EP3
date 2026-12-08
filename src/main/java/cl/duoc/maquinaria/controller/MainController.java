@@ -30,7 +30,7 @@ public class MainController {
     // EP3: asigna aquí tu implementación de MaquinaDAO
     //      (por ejemplo: = new MiImplementacionDAO();).
     //      No es necesario modificar ninguna otra parte de esta clase.
-    // =====================================================================
+    // ===============================modificadores 2=====================================
     private final MaquinaDAO dao = new MaquinaDAOMySQL();
 
     private static final Locale LOCALE_CL = Locale.forLanguageTag("es-CL");
